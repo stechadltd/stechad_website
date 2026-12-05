@@ -180,7 +180,7 @@ The `.vercelignore` file intentionally excludes only a root-level `/data` direct
 
 ### `Cannot resolve './data/stechadData'`
 
-Confirm that `src/data/stechadData.ts` exists with the exact lowercase filename and that `.vercelignore` does not contain a broad `data` pattern. Linux and Vercel resolve import paths case-sensitively....
+Confirm that `src/data/stechadData.ts` exists with the exact lowercase filename and that `.vercelignore` does not contain a broad `data` pattern. Linux and Vercel resolve import paths case-sensitively.
 
 ### Vite fails before compiling with a Node `node:util` error
 
