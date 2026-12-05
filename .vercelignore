@@ -1,5 +1,4 @@
 .aistudio
-/data
 node_modules
 dist
 .env
