@@ -1,6 +1,13 @@
+import { ArrowLeft, ArrowRight, CheckCircle2, Quote } from 'lucide-react';
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, CheckCircle2, Quote } from 'lucide-react';
+import { AssetImage } from '../components/AssetImage';
+import { ContactFormSection } from '../components/ContactFormSection';
+import { CountUpStat } from '../components/CountUpStat';
+import { SeoHead } from '../components/SeoHead';
+import { ServiceCard3D } from '../components/ServiceCard3D';
+import { StechadGlobe3D } from '../components/StechadGlobe3D';
+import { TiltCard3D } from '../components/TiltCard3D';
 import {
   AWARDS,
   CLIENTS_LIST,
@@ -11,13 +18,6 @@ import {
   TESTIMONIALS,
   WHAT_MAKES_US_DIFFERENT,
 } from '../data/stechadData';
-import { AssetImage } from '../components/AssetImage';
-import { ContactFormSection } from '../components/ContactFormSection';
-import { CountUpStat } from '../components/CountUpStat';
-import { SeoHead } from '../components/SeoHead';
-import { ServiceCard3D } from '../components/ServiceCard3D';
-import { StechadGlobe3D } from '../components/StechadGlobe3D';
-import { TiltCard3D } from '../components/TiltCard3D';
 import { useScroll3D } from '../hooks/useScroll3D';
 
 const CLIENT_SLIDES = [
@@ -275,9 +275,9 @@ export const HomePage: React.FC = () => {
       </section>
 
       {/* 5. GLOBAL NETWORK 3D SHOWCASE (RE-COLORED CRIMSON & WHITE GLOBE + COUPLING SERVER RACKS) */}
-      <section aria-label="Interactive 3D Global Delivery Network" className="bg-[#180407]">
+      {/* <section aria-label="Interactive 3D Global Delivery Network" className="bg-[#180407]">
         <StechadGlobe3D mode="showcase" className="h-[580px] w-full md:h-[650px]" />
-      </section>
+      </section> */}
 
       {/* 6. BOOK A FREE IT CONSULTATION */}
       <section className="reveal-3d bg-[#8C0000]/92 py-18 text-white">
